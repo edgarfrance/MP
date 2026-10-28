@@ -7,15 +7,15 @@ interface BoursoSimulatorProps {
 }
 
 export const BoursoSimulator: React.FC<BoursoSimulatorProps> = ({ brandColor = '#E2007A' }) => {
-  // Predefined tiers: 1€ -> 90€, 50€ -> 120€, 300€ -> 160€
+  // Predefined tiers: 1€ -> 30€, 50€ -> 60€, 300€ -> 80€
   const [deposit, setDeposit] = useState<number>(300);
   const [hasMobility, setHasMobility] = useState<boolean>(true);
 
   // Calculate instant bonus according to exact rule
   const getInstantBonus = (amount: number) => {
-    if (amount >= 300) return 160;
-    if (amount >= 50) return 120;
-    return 90; // for amount >= 1
+    if (amount >= 300) return 80;
+    if (amount >= 50) return 60;
+    return 30; // for amount >= 1
   };
 
   const instantBonus = getInstantBonus(deposit);
@@ -69,9 +69,9 @@ export const BoursoSimulator: React.FC<BoursoSimulatorProps> = ({ brandColor = '
           {/* Quick buttons */}
           <div className="grid grid-cols-3 gap-1.5 sm:gap-2.5 mb-3 sm:mb-4">
             {[
-              { val: 1, label: '1 € (Mini)', bonus: '90€ direct' },
-              { val: 50, label: '50 €', bonus: '120€ direct' },
-              { val: 300, label: '300 € (Max)', bonus: '160€ direct' },
+              { val: 1, label: '1 € (Mini)', bonus: '30€ direct' },
+              { val: 50, label: '50 €', bonus: '60€ direct' },
+              { val: 300, label: '300 € (Max)', bonus: '80€ direct' },
             ].map((tier) => (
               <button
                 key={tier.val}
