@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Copy, 
   Check, 
@@ -24,6 +24,11 @@ export const ReferralActionBox: React.FC<ReferralActionBoxProps> = ({ offer }) =
   const [copiedEmail, setCopiedEmail] = useState<boolean>(false);
   const [customCode, setCustomCode] = useState<string>(offer.defaultReferralCode || 'PARRAIN2026');
   const [isEditing, setIsEditing] = useState<boolean>(false);
+
+  useEffect(() => {
+    setCustomCode(offer.defaultReferralCode || 'PARRAIN2026');
+    setIsEditing(false);
+  }, [offer.id, offer.defaultReferralCode]);
 
   const isSingleUse = offer.isSingleUseCode;
   const contactPhone = '07 68 05 90 63';

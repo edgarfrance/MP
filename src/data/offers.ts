@@ -137,8 +137,8 @@ export const BANK_OFFERS: BankOffer[] = [
         desc: 'En 1 clic dans l\'application, transférez au moins un prélèvement pour toucher 80€ de plus.'
       }
     ],
-    defaultReferralCode: 'EDDU9063',
-    officialSiteUrl: 'https://www.boursobank.com/landing/parrainage?code_parrain=EDDU9063'
+    defaultReferralCode: 'FRDU6824',
+    officialSiteUrl: 'https://bour.so/p/CZtjAV3as5a'
   },
   {
     id: 'sg',
