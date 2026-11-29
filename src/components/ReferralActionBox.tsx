@@ -240,7 +240,7 @@ export const ReferralActionBox: React.FC<ReferralActionBoxProps> = ({ offer }) =
 
               {offer.id === 'fortuneo' ? (
                 <div className="mt-2.5 p-2.5 sm:p-3 rounded-xl bg-amber-50/80 border border-amber-200 text-amber-900 text-[11px] sm:text-xs leading-relaxed text-left">
-                  <strong>Important pour Fortuneo :</strong> Le lien ne remplit pas le code automatiquement. Vous devez <u>impérativement coller ou saisir vous-même</u> le code parrain <strong>{offer.defaultReferralCode}</strong> dans le champ « Code parrain / avantage » lors de votre souscription pour que votre prime (70€ ou 130€) soit prise en compte.
+                  <strong>Important pour Fortuneo :</strong> Le lien ne remplit pas le code automatiquement. Vous devez <u>impérativement coller ou saisir vous-même</u> le code parrain <strong>{offer.defaultReferralCode}</strong> dans le champ « Code parrain / avantage » lors de votre souscription pour que votre prime (80€ ou 150€) soit prise en compte.
                 </div>
               ) : (
                 <p className="text-[10px] sm:text-[11px] text-stone-400 text-center mt-2 leading-relaxed">

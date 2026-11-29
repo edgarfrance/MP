@@ -280,9 +280,9 @@ export const BANK_OFFERS: BankOffer[] = [
     name: 'Fortuneo Banque',
     shortName: 'Fortuneo',
     slug: 'fortuneo',
-    tagline: '70€ pour Fosfo ou 130€ pour Gold CB Mastercard',
-    badge: 'Gold ou Fosfo • Jusqu\'à 130€',
-    maxBonus: 130,
+    tagline: '80€ pour Fosfo ou 150€ pour Gold CB Mastercard',
+    badge: 'Gold ou Fosfo • Jusqu\'à 150€',
+    maxBonus: 150,
     minDepositRequired: 300,
     highlightText: '300€ de premier versement (capital récupérable) + prime quasi directe',
     theme: {
@@ -297,15 +297,15 @@ export const BANK_OFFERS: BankOffer[] = [
       gradientTo: '#0B291B',
     },
     keyPoints: [
-      '70€ pour la carte Fosfo Mastercard (accessible sans condition de revenus)',
-      '130€ pour la carte Gold Mastercard (dès 1 800€ de revenus mensuels nets)',
+      '80€ pour la carte Fosfo Mastercard (accessible sans condition de revenus)',
+      '150€ pour la carte Gold Mastercard (dès 2 200€ de revenus mensuels nets)',
       'Dépôt de 300€ obligatoire dans les deux cas (ce capital reste le vôtre)',
       'Prime versée quasi directement après validation du compte'
     ],
     cardOptions: [
       {
         name: 'Carte Fosfo Mastercard',
-        bonus: 70,
+        bonus: 80,
         minIncome: 'Aucune condition de revenus',
         requiredDeposit: 300,
         features: [
@@ -316,8 +316,8 @@ export const BANK_OFFERS: BankOffer[] = [
       },
       {
         name: 'Carte Gold CB Mastercard',
-        bonus: 130,
-        minIncome: '1 800€ nets / mois ou 10 000€ d\'épargne',
+        bonus: 150,
+        minIncome: '2 200€ nets / mois',
         requiredDeposit: 300,
         features: [
           'Assurances voyage & garanties haut de gamme incluses',
@@ -329,7 +329,7 @@ export const BANK_OFFERS: BankOffer[] = [
     payoutDelay: 'Versé quasi directement (environ 10 à 15 jours après réception du dépôt)',
     requirements: [
       'Effectuer un versement initial de 300€ minimum depuis un compte bancaire à votre nom',
-      'Pour la carte Gold : justifier de 1 800€ nets/mois (bulletins de paie ou avis d\'imposition)',
+      'Pour la carte Gold : justifier de 2 200€ nets/mois (bulletins de paie ou avis d\'imposition)',
       'Conserver le compte et la carte ouverts pendant au moins 12 mois',
       'Réaliser au moins 1 opération de paiement par mois pour maintenir la gratuité'
     ],
@@ -337,7 +337,7 @@ export const BANK_OFFERS: BankOffer[] = [
       {
         number: 1,
         title: 'Choisissez votre carte (Fosfo ou Gold)',
-        desc: 'Sélectionnez Fosfo (70€, accessible à tous) ou Gold (130€, si revenus >= 1 800€).'
+        desc: 'Sélectionnez Fosfo (80€, accessible à tous) ou Gold (150€, si revenus >= 2 200€).'
       },
       {
         number: 2,
@@ -352,7 +352,7 @@ export const BANK_OFFERS: BankOffer[] = [
       {
         number: 4,
         title: 'Encaissement de la prime',
-        desc: 'Votre bonus (70€ ou 130€) est versé presque instantanément sur votre compte courant.'
+        desc: 'Votre bonus (80€ ou 150€) est versé presque instantanément sur votre compte courant.'
       }
     ],
     defaultReferralCode: '12569618',

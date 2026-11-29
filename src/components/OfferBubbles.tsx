@@ -85,7 +85,7 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                       {offer.id === 'boursobank' && 'Dépôt dès 1€ (jusqu\'à 140€) + 80€ (20€+30€+30€)'}
                       {offer.id === 'sg' && '0€ de dépôt requis (5 paiements)'}
                       {offer.id === 'credit-agricole' && '50€ sans dépôt + 50€ mobilité'}
-                      {offer.id === 'fortuneo' && 'Fosfo 70€ / Gold 130€ (300€ dépôt)'}
+                      {offer.id === 'fortuneo' && 'Fosfo 80€ / Gold 150€ (300€ dépôt)'}
                     </span>
                   </div>
                   <div className="flex items-start gap-1.5 text-stone-500 text-[10px] sm:text-[11px]">

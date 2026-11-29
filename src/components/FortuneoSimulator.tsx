@@ -11,7 +11,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
   const cardDetails = {
     fosfo: {
       name: 'Carte Fosfo Mastercard',
-      bonus: 70,
+      bonus: 80,
       conditionRevenu: 'Aucune condition de revenus',
       incomeMet: true,
       badge: 'Accessible à tous',
@@ -23,10 +23,10 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
     },
     gold: {
       name: 'Carte Gold CB Mastercard',
-      bonus: 130,
-      conditionRevenu: '1 800 € de revenus nets mensuels requis',
+      bonus: 150,
+      conditionRevenu: '2 200 € de revenus nets mensuels requis',
       incomeMet: true,
-      badge: 'Prime maximale 130€',
+      badge: 'Prime maximale 150€',
       advantages: [
         'Garanties d\'assurance & assistance voyage haut de gamme',
         'Plafonds de paiements confortables',
@@ -47,7 +47,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
             Choix de Carte Fortuneo
           </div>
           <h3 className="text-base sm:text-xl font-bold text-stone-900 tracking-tight leading-snug">
-            Fosfo (70 €) ou Gold Mastercard (130 €)
+            Fosfo (80 €) ou Gold Mastercard (150 €)
           </h3>
           <p className="text-xs sm:text-sm text-stone-500 mt-1 leading-relaxed">
             Les deux cartes nécessitent 300 € de premier versement. Prime versée quasi directement.
@@ -85,7 +85,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
             >
               <div className="flex items-center justify-between gap-1 mb-1">
                 <span className="font-bold text-xs sm:text-sm text-stone-900">Carte Fosfo</span>
-                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+70 €</span>
+                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+80 €</span>
               </div>
               <p className="text-[11px] sm:text-xs text-stone-500 mb-2 leading-relaxed">
                 Accessible à tous sans condition de revenus.
@@ -106,10 +106,10 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
             >
               <div className="flex items-center justify-between gap-1 mb-1">
                 <span className="font-bold text-xs sm:text-sm text-stone-900">Carte Gold CB Mastercard</span>
-                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+130 €</span>
+                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+150 €</span>
               </div>
               <p className="text-[11px] sm:text-xs text-stone-500 mb-2 leading-relaxed">
-                Dès 1 800 € net / mois (ou 10 000€ d'épargne).
+                Dès 2 200 € net / mois.
               </p>
               <div className="text-[10px] sm:text-[11px] font-medium text-emerald-800 bg-emerald-100/60 inline-block px-2 py-0.5 rounded">
                 Dépôt initial : 300 €
