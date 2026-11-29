@@ -119,7 +119,7 @@ export default function App() {
                 <span>Meilleure offre du moment</span>
               </div>
               <h2 className="text-xl sm:text-3xl font-extrabold text-stone-900 tracking-tight leading-snug">
-                Meilleure offre du moment • BoursoBank (jusqu'à 240 €)
+                Meilleure offre du moment • BoursoBank (jusqu'à 300 €)
               </h2>
             </div>
             <p className="text-xs text-stone-500 max-w-sm sm:text-right">

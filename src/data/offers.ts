@@ -59,9 +59,9 @@ export const BANK_OFFERS: BankOffer[] = [
     name: 'BoursoBank',
     shortName: 'BoursoBank',
     slug: 'boursobank',
-    tagline: 'Jusqu\'à 240€ de prime cumulée avec carte Ultim gratuite',
-    badge: 'Offre Star • Jusqu\'à 240€',
-    maxBonus: 240,
+    tagline: 'Jusqu\'à 300€ de prime cumulée avec carte Ultim gratuite',
+    badge: 'Offre Star • Jusqu\'à 300€',
+    maxBonus: 300,
     minDepositRequired: 1,
     highlightText: 'Prime modulable selon votre 1er versement + 80€ mobilité',
     theme: {
@@ -76,7 +76,7 @@ export const BANK_OFFERS: BankOffer[] = [
       gradientTo: '#9D0054',
     },
     keyPoints: [
-      'Jusqu\'à 80€ direct avec 300€ de premier versement',
+      'Jusqu\'à 140€ direct avec 300€ de premier versement',
       'Primes mensuelles : 20€ le 1er mois, 30€ le 2ème, 30€ le 3ème (dès 1 paiement, sans montant minimum)',
       '+80€ supplémentaires avec la mobilité bancaire EasyMove',
       'Carte bancaire Ultim gratuite (0€ de frais de tenue de compte)'
@@ -84,19 +84,19 @@ export const BANK_OFFERS: BankOffer[] = [
     depositTiers: [
       {
         deposit: 1,
-        instantBonus: 30,
+        instantBonus: 70,
         threeMonthsBonus: 80,
         label: 'Dépôt mini de 1€'
       },
       {
         deposit: 50,
-        instantBonus: 60,
+        instantBonus: 100,
         threeMonthsBonus: 80,
         label: 'Dépôt de 50€'
       },
       {
         deposit: 300,
-        instantBonus: 80,
+        instantBonus: 140,
         threeMonthsBonus: 80,
         label: 'Dépôt de 300€ (Prime Maximale)'
       }
@@ -124,7 +124,7 @@ export const BANK_OFFERS: BankOffer[] = [
       {
         number: 3,
         title: 'Premier versement (1€, 50€ ou 300€)',
-        desc: 'Effectuez votre premier versement pour activer le compte et débloquer immédiatement 30€, 60€ ou 80€ sur votre solde.'
+        desc: 'Effectuez votre premier versement pour activer le compte et débloquer immédiatement 70€, 100€ ou 140€ sur votre solde.'
       },
       {
         number: 4,
