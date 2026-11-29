@@ -7,11 +7,11 @@ export const FAQSection: React.FC = () => {
   const faqs = [
     {
       q: 'Est-il légal d\'ouvrir un compte uniquement pour toucher la prime de parrainage ?',
-      a: 'Oui, tout à fait. Les banques en ligne (BoursoBank, Fortuneo, SG, Crédit Agricole) prévoient ces budgets marketing pour acquérir de nouveaux clients. Vous êtes parfaitement dans vos droits d\'ouvrir un compte pour profiter de l\'offre promotionnelle.',
+      a: 'Oui, tout à fait. Les banques et plateformes (BoursoBank, BNP Paribas, Fortuneo, Robinhood) prévoient ces budgets marketing pour acquérir de nouveaux clients. Vous êtes parfaitement dans vos droits d\'ouvrir un compte pour profiter de l\'offre promotionnelle.',
     },
     {
       q: 'Combien de temps faut-il conserver le compte ouvert ?',
-      a: 'En règle générale, les conditions prévoient de conserver le compte ouvert pendant au moins 12 mois. Si vous fermez le compte avant ce délai de 1 an, la banque se réserve le droit de prélever le montant de la prime. Au-delà de 12 mois, la clôture est 100% libre et gratuite.',
+      a: 'En règle générale, les conditions bancaires prévoient de conserver le compte ouvert pendant au moins 12 mois. Si vous fermez le compte avant ce délai de 1 an, la banque se réserve le droit de prélever le montant de la prime. Au-delà de 12 mois, la clôture est 100% libre et gratuite.',
     },
     {
       q: 'Les primes de parrainage bancaire sont-elles imposables ?',
@@ -19,11 +19,11 @@ export const FAQSection: React.FC = () => {
     },
     {
       q: 'Dois-je obligatoirement changer de banque principale ?',
-      a: 'Non ! Vous pouvez conserver votre banque historique sans rien modifier. La mobilité bancaire est une option facultative qui rapporte un bonus supplémentaire (+80€ chez BoursoBank, +50€ chez Crédit Agricole), mais elle n\'est jamais obligatoire pour toucher la prime principale.',
+      a: 'Non ! Vous pouvez conserver votre banque historique sans rien modifier. La mobilité bancaire est une option facultative qui rapporte un bonus supplémentaire (+80€ chez BoursoBank et +80€ chez BNP Paribas), mais elle n\'est jamais obligatoire pour toucher la prime principale.',
     },
     {
       q: 'Mon premier versement est-il bloqué sur le compte ?',
-      a: 'Absolument pas. L\'argent versé (ex: 1€, 50€ ou 300€ chez BoursoBank ou Fortuneo) est disponible immédiatement sur votre compte courant. Vous pouvez le dépenser avec votre nouvelle carte ou le revirer vers votre compte initial dès que vous le souhaitez.',
+      a: 'Absolument pas. L\'argent versé (ex: dès 1€ chez BoursoBank et BNP Paribas, 20€ chez Robinhood ou 300€ chez Fortuneo) est disponible immédiatement sur votre compte. Vous pouvez le dépenser ou le revirer vers votre compte initial dès que vous le souhaitez.',
     },
   ];
 

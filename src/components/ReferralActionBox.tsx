@@ -83,15 +83,15 @@ export const ReferralActionBox: React.FC<ReferralActionBoxProps> = ({ offer }) =
       </div>
 
       <div className="mt-3.5 sm:mt-5 space-y-3.5 sm:space-y-5">
-        {/* If single-use code (CA and SG): Show Contact Options */}
+        {/* If single-use code / link on request (BNP and Robinhood): Show Contact Options */}
         {isSingleUse ? (
           <div className="space-y-3 sm:space-y-4">
             <div className="p-3 sm:p-4 rounded-xl bg-stone-50 border border-stone-200 text-xs sm:text-sm text-stone-700 leading-relaxed">
               <div className="flex items-center gap-1.5 font-bold text-stone-900 mb-1">
                 <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-600 shrink-0" />
-                <span className="leading-snug">Code à usage unique (délivré gratuitement en 5 min)</span>
+                <span className="leading-snug">Lien / code parrainage (délivré gratuitement en 5 min)</span>
               </div>
-              Pour <strong>{offer.name}</strong>, le code de parrainage est strictement nominatif. Contactez-nous directement pour recevoir le vôtre immédiatement :
+              Pour <strong>{offer.name}</strong>, contactez-nous directement pour recevoir votre lien ou code de parrainage valide immédiatement :
             </div>
 
             {/* Quick Contact Buttons Grid */}

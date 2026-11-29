@@ -16,7 +16,8 @@ import {
 } from 'lucide-react';
 import { BankOffer } from '../data/offers';
 import { BoursoSimulator } from './BoursoSimulator';
-import { CASimulator } from './CASimulator';
+import { BNPSimulator } from './BNPSimulator';
+import { RobinhoodSimulator } from './RobinhoodSimulator';
 import { FortuneoSimulator } from './FortuneoSimulator';
 import { ReferralActionBox } from './ReferralActionBox';
 
@@ -165,7 +166,13 @@ export const BankDedicatedPage: React.FC<BankDedicatedPageProps> = ({
                 <div className="flex justify-between">
                   <span className="text-stone-400">Délai versement :</span>
                   <span className="font-semibold text-stone-800">
-                    {offer.id === 'sg' ? 'Sous 90j' : offer.id === 'boursobank' ? 'Instantané + 3 mois' : 'Sous 15 jours'}
+                    {offer.id === 'robinhood'
+                      ? 'Instantané'
+                      : offer.id === 'boursobank'
+                      ? 'Instantané + 3 mois'
+                      : offer.id === 'bnp'
+                      ? 'Après 10 paiements'
+                      : 'Sous 15 jours'}
                   </span>
                 </div>
                 <div className="flex justify-between">
@@ -205,31 +212,30 @@ export const BankDedicatedPage: React.FC<BankDedicatedPageProps> = ({
 
       {/* Main Content Body */}
       <main className="max-w-6xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-14 space-y-8 sm:space-y-12">
-        {/* Section 1: Simulator (shown for BoursoBank, Crédit Agricole, Fortuneo, omitted for SG) */}
-        {offer.id !== 'sg' && (
-          <section>
-            <div className="flex items-center justify-between mb-3.5 sm:mb-4">
-              <div>
-                <h2 className="text-lg sm:text-2xl font-bold text-stone-900 tracking-tight leading-snug">
-                  1. Simulateur en direct pour {offer.name}
-                </h2>
-                <p className="text-xs sm:text-sm text-stone-500 mt-0.5">
-                  Calculez le montant exact versé selon votre situation.
-                </p>
-              </div>
+        {/* Section 1: Simulator */}
+        <section>
+          <div className="flex items-center justify-between mb-3.5 sm:mb-4">
+            <div>
+              <h2 className="text-lg sm:text-2xl font-bold text-stone-900 tracking-tight leading-snug">
+                1. Simulateur en direct pour {offer.name}
+              </h2>
+              <p className="text-xs sm:text-sm text-stone-500 mt-0.5">
+                Calculez le montant exact versé selon votre situation.
+              </p>
             </div>
+          </div>
 
-            {offer.id === 'boursobank' && <BoursoSimulator brandColor={offer.theme.primary} />}
-            {offer.id === 'credit-agricole' && <CASimulator brandColor={offer.theme.primary} />}
-            {offer.id === 'fortuneo' && <FortuneoSimulator brandColor={offer.theme.primary} />}
-          </section>
-        )}
+          {offer.id === 'boursobank' && <BoursoSimulator brandColor={offer.theme.primary} />}
+          {offer.id === 'bnp' && <BNPSimulator brandColor={offer.theme.primary} />}
+          {offer.id === 'robinhood' && <RobinhoodSimulator brandColor={offer.theme.primary} />}
+          {offer.id === 'fortuneo' && <FortuneoSimulator brandColor={offer.theme.primary} />}
+        </section>
 
         {/* Section 2: Code Parrain & Action Box */}
         <section>
           <div className="mb-3.5 sm:mb-4">
             <h2 className="text-lg sm:text-2xl font-bold text-stone-900 tracking-tight leading-snug">
-              {offer.id === 'sg' ? '1.' : '2.'} {offer.isSingleUseCode ? 'Code parrain individuel & Contact immédiat' : 'Code parrain officiel & Activation'}
+              2. {offer.isSingleUseCode ? 'Lien / code parrain & Contact immédiat' : 'Code parrain officiel & Activation'}
             </h2>
             <p className="text-xs sm:text-sm text-stone-500 mt-0.5 leading-relaxed">
               {offer.isSingleUseCode

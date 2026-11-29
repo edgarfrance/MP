@@ -36,17 +36,17 @@ export const Footer: React.FC<FooterProps> = ({ onGoHome, onOpenBank }) => {
             </button>
             <button
               type="button"
-              onClick={() => onOpenBank('sg')}
+              onClick={() => onOpenBank('bnp')}
               className="text-stone-600 hover:text-stone-900 transition-colors cursor-pointer"
             >
-              SG
+              BNP Paribas
             </button>
             <button
               type="button"
-              onClick={() => onOpenBank('credit-agricole')}
+              onClick={() => onOpenBank('robinhood')}
               className="text-stone-600 hover:text-stone-900 transition-colors cursor-pointer"
             >
-              Crédit Agricole
+              Robinhood
             </button>
             <button
               type="button"
@@ -60,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onGoHome, onOpenBank }) => {
 
         <div className="py-4 border-b border-stone-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-3 text-stone-500 text-xs">
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-            <span className="font-semibold text-stone-700">Contact parrainage (CA & SG) :</span>
+            <span className="font-semibold text-stone-700">Contact parrainage (BNP & Robinhood) :</span>
             <a href="mailto:contact@meilleurparrainage.com" className="hover:text-stone-900 underline break-all">
               contact@meilleurparrainage.com
             </a>

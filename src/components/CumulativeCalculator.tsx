@@ -11,12 +11,9 @@ export const CumulativeCalculator: React.FC<CumulativeCalculatorProps> = ({
   offers,
   onSelectOffer,
 }) => {
-  const [selectedOfferIds, setSelectedOfferIds] = useState<string[]>([
-    'boursobank',
-    'sg',
-    'credit-agricole',
-    'fortuneo',
-  ]);
+  const [selectedOfferIds, setSelectedOfferIds] = useState<string[]>(() =>
+    offers.map((o) => o.id)
+  );
 
   const toggleOffer = (id: string) => {
     if (selectedOfferIds.includes(id)) {

@@ -37,8 +37,8 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                     style={{ backgroundColor: offer.theme.primary }}
                   >
                     {offer.id === 'boursobank' && 'BB'}
-                    {offer.id === 'sg' && 'SG'}
-                    {offer.id === 'credit-agricole' && 'CA'}
+                    {offer.id === 'bnp' && 'BNP'}
+                    {offer.id === 'robinhood' && 'RH'}
                     {offer.id === 'fortuneo' && 'FT'}
                   </div>
 
@@ -49,7 +49,7 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                       color: offer.theme.textPrimary,
                     }}
                   >
-                    {offer.id === 'credit-agricole' ? 'Aquitaine' : offer.id === 'sg' ? 'En ligne & Agence' : 'Banque en ligne'}
+                    {offer.id === 'robinhood' ? '100% en ligne' : offer.id === 'bnp' ? 'En ligne & Agence' : 'Banque en ligne'}
                   </span>
                 </div>
 
@@ -83,8 +83,8 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                     <span className="text-stone-400">•</span>
                     <span className="font-medium text-stone-700 text-[11px] sm:text-xs leading-snug">
                       {offer.id === 'boursobank' && 'Dépôt dès 1€ (jusqu\'à 140€) + 80€ (20€+30€+30€)'}
-                      {offer.id === 'sg' && '0€ de dépôt requis (5 paiements)'}
-                      {offer.id === 'credit-agricole' && '50€ sans dépôt + 50€ mobilité'}
+                      {offer.id === 'bnp' && '80€ dès 10 paiements (1€ dépôt) + 80€ mobilité'}
+                      {offer.id === 'robinhood' && '30€ instantanés en crypto (dépôt 20€ mini)'}
                       {offer.id === 'fortuneo' && 'Fosfo 80€ / Gold 150€ (300€ dépôt)'}
                     </span>
                   </div>

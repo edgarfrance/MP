@@ -1,5 +1,5 @@
 export interface BankOffer {
-  id: 'boursobank' | 'sg' | 'credit-agricole' | 'fortuneo';
+  id: 'boursobank' | 'bnp' | 'robinhood' | 'fortuneo';
   name: string;
   shortName: string;
   slug: string;
@@ -141,139 +141,137 @@ export const BANK_OFFERS: BankOffer[] = [
     officialSiteUrl: 'https://bour.so/p/CZtjAV3as5a'
   },
   {
-    id: 'sg',
-    name: 'SG (Société Générale)',
-    shortName: 'SG',
-    slug: 'sg',
-    tagline: '50€ offerts sans aucun dépôt obligatoire',
-    badge: 'Sans dépôt préalable • 50€',
-    maxBonus: 50,
-    minDepositRequired: 0,
-    highlightText: '5 micro-paiements sur 3 mois suffisent (ex: 5x 0,01€)',
+    id: 'bnp',
+    name: 'BNP Paribas',
+    shortName: 'BNP Paribas',
+    slug: 'bnp',
+    tagline: '80€ offerts dès 1€ de dépôt + 80€ avec mobilité bancaire',
+    badge: 'Dépôt libre • Jusqu\'à 160€',
+    maxBonus: 160,
+    minDepositRequired: 1,
+    highlightText: '80€ après 10 paiements (dès 0,01€) + 80€ mobilité bancaire',
     theme: {
-      primary: '#E2001A', // Rouge officiel SG
-      primaryHover: '#B80015',
-      textPrimary: '#991B1B',
-      bgSubtle: '#FEF2F2',
-      borderSubtle: '#FECACA',
-      accentBadgeBg: '#FEE2E2',
-      accentBadgeText: '#991B1B',
-      gradientFrom: '#18181B',
-      gradientTo: '#E2001A',
+      primary: '#00915A', // Vert officiel BNP Paribas
+      primaryHover: '#007548',
+      textPrimary: '#006B42',
+      bgSubtle: '#ECFDF5',
+      borderSubtle: '#A7F3D0',
+      accentBadgeBg: '#D1FAE5',
+      accentBadgeText: '#065F46',
+      gradientFrom: '#00915A',
+      gradientTo: '#005C38',
     },
     keyPoints: [
-      'Aucun dépôt obligatoire à l\'ouverture du compte',
-      '50€ versés directement dès la condition remplie',
-      'Souscription 100% en ligne (plus simple) ou directement en agence SG',
-      'Condition ultra simple : 5 paiements par carte en 3 mois (même 1 centime !)',
-      'Grand réseau d\'agences physiques partout en France + appli mobile'
+      '80€ offerts pour l\'ouverture d\'un compte (dépôt libre, dès 1€ possible)',
+      'Condition simple : 10 paiements par carte (dès 0,01€ par paiement)',
+      '+80€ supplémentaires offerts avec la mobilité bancaire',
+      'Jusqu\'à 160€ de prime cumulée au total'
     ],
-    payoutDelay: 'Versé directement sur le compte après exécution des 5 paiements',
+    mobilityBonus: 80,
+    payoutDelay: 'Après réalisation des 10 paiements par carte (+ mobilité bancaire)',
     requirements: [
-      'Être majeur et ne pas être déjà client de la SG',
-      'Code parrainage à usage unique (demandez-le gratuitement par SMS, WhatsApp ou Mail)',
-      'Ouverture possible en ligne (recommandé pour la rapidité) ou en agence physique SG',
-      'Réaliser 5 paiements par carte dans les 90 jours (recharges Amazon, boulangerie, horodateur...)',
-      'Pas de montant minimum de dépense imposé'
+      'Être une personne physique majeure et ne pas être déjà client BNP Paribas',
+      'Effectuer un premier dépôt libre (dès 1€ possible)',
+      'Réaliser 10 paiements par carte bancaire (dès 0,01€ par paiement, sans montant minimum)',
+      'Optionnel : activer la mobilité bancaire pour débloquer les +80€ supplémentaires'
     ],
     steps: [
       {
         number: 1,
-        title: 'Demandez votre code unique',
-        desc: 'Contactez-nous par SMS/WhatsApp au 07 68 05 90 63 ou mail à contact@meilleurparrainage.com pour recevoir votre code nominatif valide.'
+        title: 'Demandez votre parrainage BNP',
+        desc: 'Contactez-nous par SMS/WhatsApp au 07 68 05 90 63 ou mail à contact@meilleurparrainage.com pour recevoir votre lien/code parrainage valide.'
       },
       {
         number: 2,
-        title: 'Souscription en ligne ou en agence',
-        desc: 'Ouvrez votre compte en 5 minutes en ligne (le plus simple), ou rendez-vous en agence SG en renseignant votre code parrain.'
+        title: 'Ouverture de compte (dépôt libre dès 1€)',
+        desc: 'Ouvrez votre compte bancaire BNP Paribas avec un premier versement libre (1€ suffit).'
       },
       {
         number: 3,
-        title: 'Réception de votre carte & 5 paiements',
-        desc: 'Activez votre carte Visa et effectuez 5 paiements de montant libre (ex: 5x 0,10€) dans les 3 mois.'
+        title: '10 paiements par carte (80€ offerts)',
+        desc: 'Effectuez 10 paiements par carte, même de 0,01€ chacun (ou plus), pour débloquer votre prime de 80€.'
       },
       {
         number: 4,
-        title: 'Réception directe des 50€',
-        desc: 'La prime de 50€ est créditée automatiquement sur votre nouveau compte SG.'
+        title: 'Mobilité bancaire (+80€ en option)',
+        desc: 'Activez le service de mobilité bancaire pour recevoir 80€ supplémentaires, soit 160€ au total.'
       }
     ],
     isSingleUseCode: true,
-    defaultReferralCode: 'USAGE UNIQUE (SMS/WhatsApp)',
+    defaultReferralCode: 'SUR DEMANDE (SMS/WhatsApp)',
     contactForCode: {
       email: 'contact@meilleurparrainage.com',
       phone: '07 68 05 90 63',
       phoneRaw: '0768059063',
-      whatsappText: 'Bonjour, je souhaite recevoir un code de parrainage SG (Société Générale) svp.'
+      whatsappText: 'Bonjour, je souhaite recevoir le lien/code de parrainage BNP Paribas svp.'
     },
-    officialSiteUrl: 'https://particuliers.sg.fr'
+    officialSiteUrl: 'https://mabanque.bnpparibas'
   },
   {
-    id: 'credit-agricole',
-    name: 'Crédit Agricole (Aquitaine)',
-    shortName: 'Crédit Agricole',
-    slug: 'credit-agricole',
-    tagline: '50€ sans dépôt + 50€ avec mobilité bancaire',
-    badge: 'Aquitaine • Jusqu\'à 100€',
-    maxBonus: 100,
-    minDepositRequired: 0,
-    highlightText: '50€ instantanés sans versement + 50€ si transfert bancaire',
+    id: 'robinhood',
+    name: 'Robinhood',
+    shortName: 'Robinhood',
+    slug: 'robinhood',
+    tagline: '30€ reçus instantanément en crypto dès 20€ de dépôt (échangeables en €)',
+    badge: '100% en ligne • 30€ instantanés',
+    maxBonus: 30,
+    minDepositRequired: 20,
+    highlightText: 'Uniquement en ligne : dépôt 20€ mini -> 30€ instantanés en crypto (échangeables en €)',
     theme: {
-      primary: '#007D8A', // Vert d'eau / canard Crédit Agricole
-      primaryHover: '#006570',
-      textPrimary: '#115E59',
-      bgSubtle: '#F0FDFA',
-      borderSubtle: '#CCFBF1',
-      accentBadgeBg: '#CCFBF1',
-      accentBadgeText: '#0F766E',
-      gradientFrom: '#0A533E',
-      gradientTo: '#007D8A',
+      primary: '#18181B', // Noir emblématique Robinhood Crypto
+      primaryHover: '#27272A',
+      textPrimary: '#3F6212',
+      bgSubtle: '#F7FEE7',
+      borderSubtle: '#D9F99D',
+      accentBadgeBg: '#ECFCCB',
+      accentBadgeText: '#3F6212',
+      gradientFrom: '#18181B',
+      gradientTo: '#3F6212',
     },
     keyPoints: [
-      '50€ offerts sans aucun dépôt préalable, versés instantanément',
-      '+50€ additionnels si vous réalisez la mobilité bancaire',
-      'Réservé exclusivement aux résidents d\'Aquitaine',
-      'Justificatif de domicile obligatoire en Aquitaine'
+      'Souscription uniquement en ligne (rapide depuis smartphone)',
+      'Dépôt initial de 20€ minimum (votre capital reste disponible)',
+      'Prime de 30€ reçue instantanément en crypto',
+      'Prime échangeable en euros instantanément aussi'
     ],
-    mobilityBonus: 50,
-    payoutDelay: '50€ versés instantanément à l\'ouverture + 50€ après transfert',
+    payoutDelay: 'Instantané dès réception du dépôt de 20€ (échangeable en € immédiatement)',
     requirements: [
-      'Habiter obligatoirement en région Aquitaine (Gironde 33, Landes 40, Lot-et-Garonne 47, Dordogne 24, Pyrénées-Atlantiques 64)',
-      'Code parrainage à usage unique (demandez-le gratuitement par SMS, WhatsApp ou Mail)',
-      'Fournir un justificatif de domicile valide de moins de 3 mois',
-      'Être une personne physique majeure résidente'
+      'Souscription uniquement en ligne (personne physique majeure résidant en France)',
+      'Ne pas déjà posséder de compte Robinhood',
+      'Effectuer un dépôt initial d\'au moins 20€ pour activer la prime',
+      'Passer par le lien de parrainage lors de la création du compte'
     ],
     steps: [
       {
         number: 1,
-        title: 'Demandez votre code unique Aquitaine',
-        desc: 'Contactez-nous par SMS/WhatsApp au 07 68 05 90 63 ou mail à contact@meilleurparrainage.com pour recevoir votre lien/code nominatif.'
+        title: 'Récupérez votre lien Robinhood',
+        desc: 'Contactez-nous par SMS/WhatsApp au 07 68 05 90 63 ou mail à contact@meilleurparrainage.com pour recevoir votre lien de parrainage.'
       },
       {
         number: 2,
-        title: 'Ouverture de compte en ligne',
-        desc: 'Initiez l\'ouverture auprès du Crédit Agricole d\'Aquitaine en fournissant votre justificatif de domicile.'
+        title: 'Inscription 100% en ligne',
+        desc: 'Créez votre compte uniquement en ligne en quelques minutes et validez votre identité.'
       },
       {
         number: 3,
-        title: 'Versement instantané des 50€',
-        desc: 'Dès validation de votre dossier, les 50€ sont crédités sans aucun versement initial requis.'
+        title: 'Premier dépôt de 20€ minimum',
+        desc: 'Déposez au minimum 20€ sur votre compte Robinhood (votre argent reste disponible).'
       },
       {
         number: 4,
-        title: 'Mobilité bancaire (+50€ bonus)',
-        desc: 'Activez le service d\'aide à la mobilité bancaire pour encaisser 50€ supplémentaires.'
+        title: 'Prime de 30€ instantanée',
+        desc: 'Recevez instantanément 30€ en crypto, échangeables en euros instantanément aussi.'
       }
     ],
     isSingleUseCode: true,
-    defaultReferralCode: 'USAGE UNIQUE (SMS/WhatsApp)',
+    defaultReferralCode: 'LIEN SUR DEMANDE (SMS/WhatsApp)',
     contactForCode: {
       email: 'contact@meilleurparrainage.com',
       phone: '07 68 05 90 63',
       phoneRaw: '0768059063',
-      whatsappText: 'Bonjour, je souhaite recevoir un code de parrainage Crédit Agricole Aquitaine svp.'
+      whatsappText: 'Bonjour, je souhaite recevoir le lien de parrainage Robinhood (30€) svp.'
     },
-    officialSiteUrl: 'https://www.credit-agricole.fr/ca-aquitaine/particulier.html'
+    officialSiteUrl: 'https://robinhood.com/eu/en/about/crypto/'
   },
   {
     id: 'fortuneo',
@@ -358,12 +356,4 @@ export const BANK_OFFERS: BankOffer[] = [
     defaultReferralCode: '12569618',
     officialSiteUrl: 'https://www.fortuneo.fr/compte-bancaire/souscrire/choix-type-compte'
   }
-];
-
-export const AQUITAINE_DEPTS = [
-  { code: '33', name: 'Gironde', prefecture: 'Bordeaux (CA d\'Aquitaine)' },
-  { code: '40', name: 'Landes', prefecture: 'Mont-de-Marsan / Dax (CA d\'Aquitaine)' },
-  { code: '47', name: 'Lot-et-Garonne', prefecture: 'Agen (CA d\'Aquitaine)' },
-  { code: '24', name: 'Dordogne', prefecture: 'Périgueux (CA Charente-Périgord)' },
-  { code: '64', name: 'Pyrénées-Atlantiques', prefecture: 'Pau / Bayonne (CA Pyrénées Gascogne)' }
 ];

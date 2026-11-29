@@ -2,7 +2,8 @@ import React, { useEffect } from 'react';
 import { X, ExternalLink, Maximize2, ShieldCheck, CheckCircle2, Clock, AlertCircle } from 'lucide-react';
 import { BankOffer } from '../data/offers';
 import { BoursoSimulator } from './BoursoSimulator';
-import { CASimulator } from './CASimulator';
+import { BNPSimulator } from './BNPSimulator';
+import { RobinhoodSimulator } from './RobinhoodSimulator';
 import { FortuneoSimulator } from './FortuneoSimulator';
 import { ReferralActionBox } from './ReferralActionBox';
 
@@ -99,28 +100,29 @@ export const BankModal: React.FC<BankModalProps> = ({
 
         {/* Modal Scrollable Body */}
         <div className="p-3.5 sm:p-8 space-y-6 sm:space-y-8 max-h-[75vh] overflow-y-auto">
-          {/* Bank-Specific Interactive Simulator (omitted for SG) */}
-          {offer.id !== 'sg' && (
-            <section>
-              <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-stone-400 mb-2 sm:mb-3">
-                1. Simulation en direct
-              </div>
-              {offer.id === 'boursobank' && (
-                <BoursoSimulator brandColor={offer.theme.primary} />
-              )}
-              {offer.id === 'credit-agricole' && (
-                <CASimulator brandColor={offer.theme.primary} />
-              )}
-              {offer.id === 'fortuneo' && (
-                <FortuneoSimulator brandColor={offer.theme.primary} />
-              )}
-            </section>
-          )}
+          {/* Bank-Specific Interactive Simulator */}
+          <section>
+            <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-stone-400 mb-2 sm:mb-3">
+              1. Simulation en direct
+            </div>
+            {offer.id === 'boursobank' && (
+              <BoursoSimulator brandColor={offer.theme.primary} />
+            )}
+            {offer.id === 'bnp' && (
+              <BNPSimulator brandColor={offer.theme.primary} />
+            )}
+            {offer.id === 'robinhood' && (
+              <RobinhoodSimulator brandColor={offer.theme.primary} />
+            )}
+            {offer.id === 'fortuneo' && (
+              <FortuneoSimulator brandColor={offer.theme.primary} />
+            )}
+          </section>
 
           {/* Referral Box & Activation */}
           <section>
             <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-stone-400 mb-2 sm:mb-3">
-              {offer.id === 'sg' ? '1.' : '2.'} Code parrain & Activation
+              2. Code parrain & Activation
             </div>
             <ReferralActionBox offer={offer} />
           </section>
