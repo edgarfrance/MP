@@ -56,7 +56,7 @@ export const CumulativeCalculator: React.FC<CumulativeCalculatorProps> = ({
         </div>
       </div>
 
-      <div className="mt-4 sm:mt-6 grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3">
+      <div className="mt-4 sm:mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-3">
         {offers.map((offer) => {
           const isChecked = selectedOfferIds.includes(offer.id);
           return (

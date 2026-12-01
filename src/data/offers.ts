@@ -1,5 +1,5 @@
 export interface BankOffer {
-  id: 'boursobank' | 'bnp' | 'robinhood' | 'fortuneo';
+  id: 'boursobank' | 'bnp' | 'robinhood' | 'fortuneo' | 'trade-republic';
   name: string;
   shortName: string;
   slug: string;
@@ -278,7 +278,7 @@ export const BANK_OFFERS: BankOffer[] = [
     name: 'Fortuneo Banque',
     shortName: 'Fortuneo',
     slug: 'fortuneo',
-    tagline: '80€ pour Fosfo ou 150€ pour Gold CB Mastercard',
+    tagline: '90€ pour Fosfo ou 150€ pour Gold CB Mastercard',
     badge: 'Gold ou Fosfo • Jusqu\'à 150€',
     maxBonus: 150,
     minDepositRequired: 300,
@@ -295,7 +295,7 @@ export const BANK_OFFERS: BankOffer[] = [
       gradientTo: '#0B291B',
     },
     keyPoints: [
-      '80€ pour la carte Fosfo Mastercard (accessible sans condition de revenus)',
+      '90€ pour la carte Fosfo Mastercard (accessible sans condition de revenus)',
       '150€ pour la carte Gold Mastercard (dès 2 200€ de revenus mensuels nets)',
       'Dépôt de 300€ obligatoire dans les deux cas (ce capital reste le vôtre)',
       'Prime versée quasi directement après validation du compte'
@@ -303,7 +303,7 @@ export const BANK_OFFERS: BankOffer[] = [
     cardOptions: [
       {
         name: 'Carte Fosfo Mastercard',
-        bonus: 80,
+        bonus: 90,
         minIncome: 'Aucune condition de revenus',
         requiredDeposit: 300,
         features: [
@@ -335,7 +335,7 @@ export const BANK_OFFERS: BankOffer[] = [
       {
         number: 1,
         title: 'Choisissez votre carte (Fosfo ou Gold)',
-        desc: 'Sélectionnez Fosfo (80€, accessible à tous) ou Gold (150€, si revenus >= 2 200€).'
+        desc: 'Sélectionnez Fosfo (90€, accessible à tous) ou Gold (150€, si revenus >= 2 200€).'
       },
       {
         number: 2,
@@ -350,10 +350,77 @@ export const BANK_OFFERS: BankOffer[] = [
       {
         number: 4,
         title: 'Encaissement de la prime',
-        desc: 'Votre bonus (80€ ou 150€) est versé presque instantanément sur votre compte courant.'
+        desc: 'Votre bonus (90€ ou 150€) est versé presque instantanément sur votre compte courant.'
       }
     ],
     defaultReferralCode: '12569618',
     officialSiteUrl: 'https://www.fortuneo.fr/compte-bancaire/souscrire/choix-type-compte'
+  },
+  {
+    id: 'trade-republic',
+    name: 'Trade Republic',
+    shortName: 'Trade Republic',
+    slug: 'trade-republic',
+    tagline: 'Prime aléatoire de 5€ à 200€ versée instantanément (souvent gros montant)',
+    badge: 'Prime instantanée • 5€ à 200€',
+    maxBonus: 200,
+    minDepositRequired: 100,
+    highlightText: 'Dépôt 100€ retirable direct + 3 achats dès 5€ -> prime aléatoire 5€ à 200€',
+    theme: {
+      primary: '#1D4ED8', // Bleu profond Trade Republic
+      primaryHover: '#1E40AF',
+      textPrimary: '#1E3A8A',
+      bgSubtle: '#EFF6FF',
+      borderSubtle: '#BFDBFE',
+      accentBadgeBg: '#DBEAFE',
+      accentBadgeText: '#1E40AF',
+      gradientFrom: '#1D4ED8',
+      gradientTo: '#1E3A8A',
+    },
+    keyPoints: [
+      'Prime aléatoire entre 5€ et 200€ (souvent un gros montant gagné)',
+      'Dépôt de 100€ retirable directement après l\'opération',
+      '3 investissements différents (ex : 3 achats de 5€ en crypto ou actions)',
+      'Possible de revendre directement et de retirer le dépôt immédiatement',
+      'Prime versée instantanément dès le 3ème investissement'
+    ],
+    payoutDelay: 'Instantané dès réalisation des 3 investissements',
+    requirements: [
+      'Être une personne physique majeure résidant en France et nouveau client Trade Republic',
+      'Déposer 100€ sur votre compte (somme retirable directement après)',
+      'Faire 3 investissements différents avec les 100€ (ex : 3 achats de 5€ en crypto ou actions)',
+      'Possibilité de revendre directement vos achats et de retirer votre dépôt dans la foulée'
+    ],
+    steps: [
+      {
+        number: 1,
+        title: 'Demandez votre lien Trade Republic',
+        desc: 'Contactez-nous par SMS/WhatsApp au 07 68 05 90 63 ou mail à contact@meilleurparrainage.com pour recevoir votre lien de parrainage.'
+      },
+      {
+        number: 2,
+        title: 'Dépôt de 100€ (retirable direct)',
+        desc: 'Ouvrez votre compte en ligne et effectuez un dépôt de 100€ (vous pourrez le retirer directement après).'
+      },
+      {
+        number: 3,
+        title: '3 investissements différents (ex : 3 × 5€)',
+        desc: 'Effectuez 3 achats différents en actions ou crypto (ex : 3 × 5€). Vous pouvez revendre directement et retirer vos 100€.'
+      },
+      {
+        number: 4,
+        title: 'Prime aléatoire 5€ à 200€ instantanée',
+        desc: 'Votre prime (entre 5€ et 200€, souvent un gros montant gagné) est versée instantanément.'
+      }
+    ],
+    isSingleUseCode: true,
+    defaultReferralCode: 'LIEN SUR DEMANDE (SMS/WhatsApp)',
+    contactForCode: {
+      email: 'contact@meilleurparrainage.com',
+      phone: '07 68 05 90 63',
+      phoneRaw: '0768059063',
+      whatsappText: 'Bonjour, je souhaite recevoir le lien de parrainage Trade Republic (5€ à 200€) svp.'
+    },
+    officialSiteUrl: 'https://traderepublic.com/fr-fr'
   }
 ];

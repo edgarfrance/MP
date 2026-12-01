@@ -7,7 +7,7 @@ export const FAQSection: React.FC = () => {
   const faqs = [
     {
       q: 'Est-il légal d\'ouvrir un compte uniquement pour toucher la prime de parrainage ?',
-      a: 'Oui, tout à fait. Les banques et plateformes (BoursoBank, BNP Paribas, Fortuneo, Robinhood) prévoient ces budgets marketing pour acquérir de nouveaux clients. Vous êtes parfaitement dans vos droits d\'ouvrir un compte pour profiter de l\'offre promotionnelle.',
+      a: 'Oui, tout à fait. Les banques et plateformes (BoursoBank, BNP Paribas, Fortuneo, Robinhood, Trade Republic) prévoient ces budgets marketing pour acquérir de nouveaux clients. Vous êtes parfaitement dans vos droits d\'ouvrir un compte pour profiter de l\'offre promotionnelle.',
     },
     {
       q: 'Combien de temps faut-il conserver le compte ouvert ?',
@@ -23,7 +23,7 @@ export const FAQSection: React.FC = () => {
     },
     {
       q: 'Mon premier versement est-il bloqué sur le compte ?',
-      a: 'Absolument pas. L\'argent versé (ex: dès 1€ chez BoursoBank et BNP Paribas, 20€ chez Robinhood ou 300€ chez Fortuneo) est disponible immédiatement sur votre compte. Vous pouvez le dépenser ou le revirer vers votre compte initial dès que vous le souhaitez.',
+      a: 'Absolument pas. L\'argent versé (ex: dès 1€ chez BoursoBank et BNP Paribas, 20€ chez Robinhood, 100€ chez Trade Republic ou 300€ chez Fortuneo) reste disponible et retirable dès que vous le souhaitez.',
     },
   ];
 

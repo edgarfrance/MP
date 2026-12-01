@@ -34,7 +34,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onGoHome, activeView }) => {
 
           <div className="inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-stone-100 border border-stone-200 text-stone-700 text-[10px] sm:text-xs font-semibold whitespace-nowrap">
             <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-600 shrink-0" />
-            <span>Jusqu'à 640 €</span>
+            <span>Jusqu'à 840 €</span>
           </div>
         </div>
       </div>

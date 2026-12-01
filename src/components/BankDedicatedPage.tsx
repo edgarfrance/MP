@@ -19,6 +19,7 @@ import { BoursoSimulator } from './BoursoSimulator';
 import { BNPSimulator } from './BNPSimulator';
 import { RobinhoodSimulator } from './RobinhoodSimulator';
 import { FortuneoSimulator } from './FortuneoSimulator';
+import { TradeRepublicSimulator } from './TradeRepublicSimulator';
 import { ReferralActionBox } from './ReferralActionBox';
 
 interface BankDedicatedPageProps {
@@ -166,7 +167,7 @@ export const BankDedicatedPage: React.FC<BankDedicatedPageProps> = ({
                 <div className="flex justify-between">
                   <span className="text-stone-400">Délai versement :</span>
                   <span className="font-semibold text-stone-800">
-                    {offer.id === 'robinhood'
+                    {offer.id === 'robinhood' || offer.id === 'trade-republic'
                       ? 'Instantané'
                       : offer.id === 'boursobank'
                       ? 'Instantané + 3 mois'
@@ -229,6 +230,7 @@ export const BankDedicatedPage: React.FC<BankDedicatedPageProps> = ({
           {offer.id === 'bnp' && <BNPSimulator brandColor={offer.theme.primary} />}
           {offer.id === 'robinhood' && <RobinhoodSimulator brandColor={offer.theme.primary} />}
           {offer.id === 'fortuneo' && <FortuneoSimulator brandColor={offer.theme.primary} />}
+          {offer.id === 'trade-republic' && <TradeRepublicSimulator brandColor={offer.theme.primary} />}
         </section>
 
         {/* Section 2: Code Parrain & Action Box */}
@@ -334,7 +336,7 @@ export const BankDedicatedPage: React.FC<BankDedicatedPageProps> = ({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
             {otherOffers.map((item) => (
               <div
                 key={item.id}

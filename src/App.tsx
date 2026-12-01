@@ -24,7 +24,7 @@ export default function App() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-      if (['boursobank', 'bnp', 'robinhood', 'fortuneo'].includes(hash)) {
+      if (['boursobank', 'bnp', 'robinhood', 'fortuneo', 'trade-republic'].includes(hash)) {
         setCurrentRoute(hash);
         setSelectedModalOffer(null);
       } else {

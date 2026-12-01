@@ -5,6 +5,7 @@ import { BoursoSimulator } from './BoursoSimulator';
 import { BNPSimulator } from './BNPSimulator';
 import { RobinhoodSimulator } from './RobinhoodSimulator';
 import { FortuneoSimulator } from './FortuneoSimulator';
+import { TradeRepublicSimulator } from './TradeRepublicSimulator';
 import { ReferralActionBox } from './ReferralActionBox';
 
 interface BankModalProps {
@@ -116,6 +117,9 @@ export const BankModal: React.FC<BankModalProps> = ({
             )}
             {offer.id === 'fortuneo' && (
               <FortuneoSimulator brandColor={offer.theme.primary} />
+            )}
+            {offer.id === 'trade-republic' && (
+              <TradeRepublicSimulator brandColor={offer.theme.primary} />
             )}
           </section>
 

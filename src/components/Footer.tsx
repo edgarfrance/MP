@@ -55,12 +55,19 @@ export const Footer: React.FC<FooterProps> = ({ onGoHome, onOpenBank }) => {
             >
               Fortuneo
             </button>
+            <button
+              type="button"
+              onClick={() => onOpenBank('trade-republic')}
+              className="text-stone-600 hover:text-stone-900 transition-colors cursor-pointer"
+            >
+              Trade Republic
+            </button>
           </div>
         </div>
 
         <div className="py-4 border-b border-stone-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-3 text-stone-500 text-xs">
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-            <span className="font-semibold text-stone-700">Contact parrainage (BNP & Robinhood) :</span>
+            <span className="font-semibold text-stone-700">Contact parrainage (BNP, Robinhood & Trade Republic) :</span>
             <a href="mailto:contact@meilleurparrainage.com" className="hover:text-stone-900 underline break-all">
               contact@meilleurparrainage.com
             </a>

@@ -15,7 +15,7 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
 }) => {
   return (
     <div className="w-full">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
         {offers.map((offer) => {
           return (
             <div
@@ -40,6 +40,7 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                     {offer.id === 'bnp' && 'BNP'}
                     {offer.id === 'robinhood' && 'RH'}
                     {offer.id === 'fortuneo' && 'FT'}
+                    {offer.id === 'trade-republic' && 'TR'}
                   </div>
 
                   <span
@@ -49,7 +50,13 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                       color: offer.theme.textPrimary,
                     }}
                   >
-                    {offer.id === 'robinhood' ? '100% en ligne' : offer.id === 'bnp' ? 'En ligne & Agence' : 'Banque en ligne'}
+                    {offer.id === 'robinhood'
+                      ? '100% en ligne'
+                      : offer.id === 'trade-republic'
+                      ? 'Investissement'
+                      : offer.id === 'bnp'
+                      ? 'En ligne & Agence'
+                      : 'Banque en ligne'}
                   </span>
                 </div>
 
@@ -85,7 +92,8 @@ export const OfferBubbles: React.FC<OfferBubblesProps> = ({
                       {offer.id === 'boursobank' && 'Dépôt dès 1€ (jusqu\'à 140€) + 80€ (20€+30€+30€)'}
                       {offer.id === 'bnp' && '80€ dès 10 paiements (1€ dépôt) + 80€ mobilité'}
                       {offer.id === 'robinhood' && '30€ instantanés en crypto (dépôt 20€ mini)'}
-                      {offer.id === 'fortuneo' && 'Fosfo 80€ / Gold 150€ (300€ dépôt)'}
+                      {offer.id === 'fortuneo' && 'Fosfo 90€ / Gold 150€ (300€ dépôt)'}
+                      {offer.id === 'trade-republic' && '5€ à 200€ aléatoires (dépôt 100€ retirable + 3 achats)'}
                     </span>
                   </div>
                   <div className="flex items-start gap-1.5 text-stone-500 text-[10px] sm:text-[11px]">

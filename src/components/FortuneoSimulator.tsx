@@ -11,7 +11,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
   const cardDetails = {
     fosfo: {
       name: 'Carte Fosfo Mastercard',
-      bonus: 80,
+      bonus: 90,
       conditionRevenu: 'Aucune condition de revenus',
       incomeMet: true,
       badge: 'Accessible à tous',
@@ -47,7 +47,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
             Choix de Carte Fortuneo
           </div>
           <h3 className="text-base sm:text-xl font-bold text-stone-900 tracking-tight leading-snug">
-            Fosfo (80 €) ou Gold Mastercard (150 €)
+            Fosfo (90 €) ou Gold Mastercard (150 €)
           </h3>
           <p className="text-xs sm:text-sm text-stone-500 mt-1 leading-relaxed">
             Les deux cartes nécessitent 300 € de premier versement. Prime versée quasi directement.
@@ -85,7 +85,7 @@ export const FortuneoSimulator: React.FC<FortuneoSimulatorProps> = ({ brandColor
             >
               <div className="flex items-center justify-between gap-1 mb-1">
                 <span className="font-bold text-xs sm:text-sm text-stone-900">Carte Fosfo</span>
-                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+80 €</span>
+                <span className="font-num text-sm sm:text-lg font-bold text-emerald-700 whitespace-nowrap">+90 €</span>
               </div>
               <p className="text-[11px] sm:text-xs text-stone-500 mb-2 leading-relaxed">
                 Accessible à tous sans condition de revenus.
